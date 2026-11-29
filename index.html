@@ -222,6 +222,9 @@
   @media (prefers-reduced-motion: reduce){
     *{transition:none !important;scroll-behavior:auto !important;}
   }
+  .ev-flyer{flex:0 0 150px;}
+  .ev-flyer img{width:150px;height:150px;border-radius:12px;display:block;object-fit:cover;}
+  .ev-text{flex:1 1 360px;}
 </style>
 </head>
 <body>
@@ -308,7 +311,8 @@
 <section class="event" id="events">
   <div class="wrap">
     <div class="event-card">
-      <div>
+      <a href="un-water-conference.html" class="ev-flyer"><img src="img/un-side-event-flyer.webp" alt="Event flyer" width="800" height="800" loading="lazy"></a>
+      <div class="ev-text">
         <div class="event-eyebrow">Next Event &middot; Saturday 5 December 2026 &middot; Online</div>
         <h2>From Presence to Influence: Young Women Reshaping Multilateral Water Decisions</h2>
         <p>Our official virtual side event at the 2026 UN Water Conference, co-organized with South Asia Young Women in Water (SAYWiW). Free and open to all, 90 minutes, in English with live captions.</p>
