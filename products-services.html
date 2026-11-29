@@ -144,13 +144,6 @@
   .cart-btn{position:relative;display:inline-flex;align-items:center;gap:8px;font:inherit;font-size:14px;font-weight:700;color:var(--navy);background:var(--lightblue);border:0;border-radius:999px;padding:11px 18px;cursor:pointer;}
   .cart-btn .count{min-width:20px;height:20px;border-radius:999px;background:var(--orange);color:#fff;font-size:12px;display:inline-flex;align-items:center;justify-content:center;padding:0 6px;}
   .shop-hero h1{max-width:760px;}
-  .bt h2{font-size:clamp(30px,4.4vw,48px);color:var(--navy);margin:10px 0 16px;}
-  .bt p{font-size:16.5px;color:rgba(39,54,85,.78);margin-bottom:14px;max-width:680px;}
-  .bt-facts{list-style:none;padding:0;margin:22px 0 26px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:860px;}
-  .bt-facts li{background:var(--white);border-radius:14px;padding:16px 18px;}
-  .bt-facts strong{display:block;font-size:15px;color:var(--navy);}
-  .bt-facts span{display:block;font-size:13px;color:var(--navy);opacity:.7;margin-top:4px;}
-  @media (max-width:720px){.bt-facts{grid-template-columns:1fr;}}
   .tk-feature{display:grid;grid-template-columns:320px 1fr;gap:56px;align-items:center;}
   .book{width:100%;height:auto;display:block;border-radius:6px 12px 12px 6px;box-shadow:0 1px 0 rgba(39,54,85,.06),0 22px 45px -18px rgba(39,54,85,.45);background:var(--lightblue);}
   .tk-feature h2{font-size:clamp(30px,4.4vw,48px);color:var(--navy);margin:10px 0 16px;}
@@ -249,12 +242,12 @@
             <a href="community-education.html#workshops">Workshops &amp; Webinars</a>
             <a href="community-education.html#water-cafes">Water Caf&eacute;s</a>
             <a href="community-education.html#podcast">Podcast</a>
+            <a href="community-education.html#basin-territory">Basin &amp; Territory</a>
             <a href="community-education.html#projects">Projects</a>
           </div>
           <div class="drop-group">
             <a class="drop-label" href="products-services.html">Products &amp; Services</a>
             <a href="toolkit.html">Waterways of Change Toolkit</a>
-            <a href="products-services.html#basin-territory">Basin &amp; Territory</a>
             <a href="products-services.html#services">Consulting &amp; Workshops</a>
           </div>
         </div>
@@ -275,7 +268,7 @@
 <section class="page-hero shop-hero">
   <div class="wrap">
     <div class="eyebrow crumb"><a href="work.html" style="color:inherit;">Our Work</a> &middot; Products &amp; Services</div>
-    <h1>Tools, games and services for water justice.</h1>
+    <h1>Tools and services for water justice.</h1>
     <p>Everything we offer is built from our work with young people and communities, and every purchase or project funds AWA's work.</p>
   </div>
 </section>
@@ -292,25 +285,6 @@
       <div class="cta-row" style="justify-content:flex-start">
         <a class="btn btn-orange btn-lg" href="toolkit.html">Explore the toolkit</a>
         <a class="btn btn-outline-navy btn-lg" href="#interest" data-interest="Toolkit launch">Notify me at launch</a>
-      </div>
-    </div>
-  </div>
-</section>
-<section class="bg-sage" id="basin-territory" style="scroll-margin-top:80px;">
-  <div class="wrap bt">
-    <div>
-      <div class="eyebrow-o">Educational card game &middot; New</div>
-      <h2>Basin &amp; Territory</h2>
-      <p>A collectible card game about water and the territories it connects. Each card is a river, a lake or an aquifer, and players trade cards with each other to learn how water shapes the places and people around it.</p>
-      <p>Our first edition starts with Latin American basins and will be presented at the 2026 UN Water Conference.</p>
-      <ul class="bt-facts">
-        <li><strong>Rivers, lakes &amp; aquifers</strong><span>One card for each water body</span></li>
-        <li><strong>Trade to 50 points</strong><span>Swap cards with other players</span></li>
-        <li><strong>Become a Water Legend</strong><span>The goal of every game</span></li>
-      </ul>
-      <div class="cta-row" style="justify-content:flex-start">
-        <a class="btn btn-orange btn-lg" href="#interest" data-interest="Basin &amp; Territory">Notify me</a>
-        <a class="btn btn-outline-navy btn-lg" href="#interest" data-interest="Basin &amp; Territory">Bring it to your school or event</a>
       </div>
     </div>
   </div>
@@ -359,7 +333,7 @@
     <div>
       <div class="eyebrow-o">Stay in the loop</div>
       <h2>Be the first to know</h2>
-      <p>Join the launch list for the Waterways of Change toolkit and the Basin &amp; Territory card game, or ask us about any of our services.</p>
+      <p>Join the launch list for the Waterways of Change toolkit, or ask us about any of our services.</p>
     </div>
     <form name="shop-interest" method="POST" action="https://formspree.io/f/mjygvzgp" class="interest-form">
       <input type="hidden" name="_subject" value="New message from the AWA Products & Services page">
@@ -367,7 +341,7 @@
       <label for="i-name">Name</label><input id="i-name" name="name" required autocomplete="name">
       <label for="i-email">Email</label><input id="i-email" name="email" type="email" required autocomplete="email">
       <label for="i-topic">I'm interested in</label>
-      <select id="i-topic" name="interest"><option>Toolkit launch</option><option>Basin &amp; Territory</option><option>Youth engagement consulting</option><option>Participatory research</option><option>Advocacy &amp; policy support</option><option>Workshops &amp; training</option></select>
+      <select id="i-topic" name="interest"><option>Toolkit launch</option><option>Youth engagement consulting</option><option>Participatory research</option><option>Advocacy &amp; policy support</option><option>Workshops &amp; training</option></select>
       <label for="i-msg">Message (optional)</label><textarea id="i-msg" name="message" placeholder="For consulting or workshops: tell us about your group, goals and timeline."></textarea>
       <button class="btn btn-orange btn-lg" type="submit">Send</button>
     </form>
