@@ -205,6 +205,9 @@
   .xcard.muted{background:transparent;border:2px dashed rgba(39,54,85,0.18);justify-content:center;}
   .crumb a{color:inherit;}
   .tl-item img.tl-thumb{object-fit:cover;}
+  .tl-thumb-link{flex-shrink:0;display:block;}
+  .tl-thumb-link img.tl-thumb{border:1px solid rgba(39,54,85,.12);background:#fff;}
+  @media (max-width:720px){.tl-thumb-link{width:100%;} .tl-thumb-link img.tl-thumb{object-fit:contain;}}
   @media (max-width:900px){.split,.card-grid,.card-grid.three{grid-template-columns:1fr;gap:22px;} .split img.ph{order:-1;}}
   .event-card{margin-bottom:0;}
   .bg-white .event-card{background:var(--cream);}
@@ -324,7 +327,7 @@
         <div><h3>UN 2026 Water Conference, Special Accreditation</h3><p>The only youth-led organization registered in Peru accredited for this landmark global conference. <a href="un-water-conference.html" style="text-decoration:underline;">See our side event</a>.</p></div>
       </div>
       <div class="tl-item">
-        <a href="https://stakeholdersforwater.org/declaration" target="_blank" rel="noopener"><img class="tl-thumb" src="img/events/stakeholder-declaration.webp" alt="Stakeholder Declaration: the final Declaration is open for endorsement" loading="lazy"></a>
+        <a href="https://stakeholdersforwater.org/declaration" target="_blank" rel="noopener" class="tl-thumb-link"><img class="tl-thumb" src="img/events/stakeholder-declaration-thumb.webp" alt="Stakeholder Declaration: the final Declaration is open for endorsement" loading="lazy"></a>
         <div class="tl-year">2026</div>
         <div><h3>Stakeholder Declaration for the 2026 UN Water Conference and Beyond</h3><p>AWA's Executive Director served as a drafting lead of this joint declaration of stakeholders and rights holders, calling for water and sanitation to be permanently anchored at the highest level of the UN system. The final Declaration is now open for endorsement by institutions, networks and Member States: sign on by 3 December to be listed in the print version (open until 31 December). <a href="https://stakeholdersforwater.org/declaration" target="_blank" rel="noopener" style="text-decoration:underline;">Read and endorse the declaration</a>.</p></div>
       </div>
