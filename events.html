@@ -158,13 +158,24 @@
         <a href="work.html">Our Work</a>
         <button class="drop-toggle" type="button" aria-label="Show our work areas" aria-expanded="false"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5L5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         <div class="drop-menu">
-          <a href="research.html">Research</a>
-          <a href="toolkit.html">Waterways of Change Toolkit</a>
-          <a href="youth.html">Ambassador Program</a>
-          <a href="work.html#podcast">Podcast</a>
-          <a href="work.html#field-work">Field Work</a>
-          <a href="work.html#water-cafe">Water Caf&eacute;</a>
-          <a href="work.html#workshops">Workshops</a>
+          <div class="drop-group">
+            <span class="drop-label">Research &amp; Policy</span>
+            <a href="research.html">Research Program</a>
+            <a href="research.html#marcona">Marcona Study, with Fondemar</a>
+          </div>
+          <div class="drop-group">
+            <span class="drop-label">Community &amp; Education</span>
+            <a href="work.html#workshops">Workshops &amp; Webinars</a>
+            <a href="events.html">Water Caf&eacute; &amp; Community Events</a>
+            <a href="work.html#podcast">Podcast</a>
+            <a href="work.html#field-work">Field Work</a>
+          </div>
+          <div class="drop-group">
+            <span class="drop-label">Products &amp; Services</span>
+            <a href="toolkit.html">Waterways of Change Toolkit</a>
+            <a href="youth.html">Ambassador Program</a>
+            <a href="shop.html">All Products &amp; Services</a>
+          </div>
         </div>
       </div>
       <a href="youth.html">Youth in Action</a>
@@ -174,7 +185,6 @@
       <a href="sdgs.html">Know Your SDGs</a>
       <a href="behind.html">Behind AWA</a>
       <a href="blog/index.html">Blog</a>
-      <a href="shop.html">Tools &amp; Services</a>
     </div>
     <a href="https://gofund.me/d1b1653e1" class="btn btn-outline-navy" target="_blank" rel="noopener">Donate</a>
     <button class="mobile-toggle" aria-label="Menu">&#9776;</button>
@@ -318,7 +328,9 @@
   .nav-drop{position:relative;display:flex;align-items:center;gap:2px;}
   .drop-toggle{background:none;border:0;padding:4px;cursor:pointer;color:var(--navy);opacity:.7;line-height:0;}
   .drop-toggle svg{transition:transform .2s;}
-  .drop-menu{position:absolute;top:100%;left:-18px;min-width:250px;padding:10px;margin-top:10px;background:var(--white,#fff);border-radius:14px;box-shadow:0 14px 34px rgba(39,54,85,.16);display:flex;flex-direction:column;opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity .15s,transform .15s,visibility .15s;z-index:60;}
+  .drop-menu{position:absolute;top:100%;left:-18px;width:max-content;padding:16px;margin-top:10px;background:var(--white,#fff);border-radius:14px;box-shadow:0 14px 34px rgba(39,54,85,.16);display:grid;grid-template-columns:repeat(3,minmax(190px,auto));gap:4px 14px;opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity .15s,transform .15s,visibility .15s;z-index:60;}
+  .drop-group{display:flex;flex-direction:column;}
+  .drop-label{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--orange);padding:4px 12px 6px;white-space:nowrap;}
   .drop-menu::before{content:'';position:absolute;left:0;right:0;top:-14px;height:14px;}
   .drop-menu a{display:block;padding:9px 12px;border-radius:8px;font-size:14px;opacity:1 !important;}
   .drop-menu a:hover,.drop-menu a:focus-visible{background:var(--cream,#FBF8F3);color:var(--orange);}
@@ -334,7 +346,8 @@
     .nav-links.open .nav-drop{flex-wrap:wrap;width:100%;}
     .nav-links.open .drop-toggle{padding:10px 12px;}
     .nav-links.open .drop-menu{position:static;box-shadow:none;background:transparent;min-width:0;width:100%;padding:0 0 4px 14px;margin:0;border-left:2px solid var(--lightblue,#CDDFFA);display:none;opacity:1;visibility:visible;transform:none;}
-    .nav-links.open .nav-drop.open .drop-menu{display:flex;}
+    .nav-links.open .nav-drop.open .drop-menu{display:flex;flex-direction:column;}
+    .nav-links.open .drop-label{padding:10px 0 2px;}
     .nav-links.open .nav-drop:hover .drop-toggle svg{transform:none;}
     .nav-links.open .nav-drop.open .drop-toggle svg{transform:rotate(180deg);}
     .nav-links.open .drop-menu a{padding:7px 0;font-size:15px;}
