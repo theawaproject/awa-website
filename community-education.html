@@ -7,8 +7,8 @@
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Research | The AWA Project</title>
-<meta name="description" content="Youth-led water research by The AWA Project, starting with our study on youth participation in water management in San Juan de Marcona, Ica, Peru.">
+<title>Community &amp; Education | The AWA Project</title>
+<meta name="description" content="Workshops, webinars, Water Caf&eacute;s, the Water Voices podcast and community projects by The AWA Project.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -76,12 +76,28 @@
 
   .init-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
   .init-card{background:var(--white);border:1px solid rgba(39,54,85,0.08);border-radius:18px;padding:28px;}
-  .init-photo{width:100%;height:150px;object-fit:cover;border-radius:12px;margin-bottom:18px;}
   .init-card .tag{font-size:11px;text-transform:uppercase;letter-spacing:0.05em;color:var(--orange);font-weight:700;margin-bottom:10px;display:block;}
   .init-card h3{font-family:'Inter',sans-serif;font-weight:700;font-size:17px;margin-bottom:10px;}
   .init-card p{font-size:14px;color:rgba(39,54,85,0.72);}
 
   .timeline{display:flex;flex-direction:column;gap:18px;}
+  .wc-feature{margin-top:28px;background:var(--white);border-radius:20px;padding:32px;scroll-margin-top:100px;}
+  .wc-kicker{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--orange);margin-bottom:8px;}
+  .wc-text h3{font-family:'Inter',sans-serif;font-weight:800;font-size:22px;color:var(--navy);text-transform:none;margin-bottom:10px;}
+  .wc-text p{font-size:15px;line-height:1.65;max-width:760px;color:var(--navy);opacity:.85;}
+  .wc-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:24px;}
+  .wc-item{padding:0;border:0;background:none;cursor:zoom-in;border-radius:12px;overflow:hidden;display:block;}
+  .wc-item img{width:100%;height:auto;aspect-ratio:10/7;object-fit:cover;display:block;transition:transform .3s;}
+  .wc-item:hover img,.wc-item:focus-visible img{transform:scale(1.04);}
+  .wc-item:focus-visible{outline:3px solid var(--orange);outline-offset:2px;}
+  .wc-lightbox{margin:auto;border:0;padding:0;background:transparent;max-width:min(1100px,94vw);max-height:92vh;overflow:visible;}
+  .wc-lightbox::backdrop{background:rgba(20,28,45,.88);}
+  .wc-lightbox img{display:block;max-width:min(1100px,94vw);max-height:86vh;border-radius:10px;}
+  .lb-btn{position:absolute;background:rgba(255,255,255,.92);color:var(--navy);border:0;width:44px;height:44px;border-radius:50%;font-size:28px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;}
+  .lb-close{top:-14px;right:-14px;}
+  .lb-prev{left:10px;top:50%;transform:translateY(-50%);}
+  .lb-next{right:10px;top:50%;transform:translateY(-50%);}
+  @media (max-width:720px){.wc-feature{padding:20px;} .wc-gallery{grid-template-columns:repeat(2,1fr);gap:8px;} .lb-close{top:8px;right:8px;}}
   .tl-item{display:flex;gap:20px;padding:22px 24px;background:var(--cream);border-radius:16px;}
   .bg-navy .tl-item{background:rgba(255,255,255,0.06);}
   .bg-sage .tl-item{background:var(--white);}
@@ -89,6 +105,8 @@
   .tl-item h3{font-family:'Inter',sans-serif;font-weight:700;font-size:16px;margin-bottom:6px;}
   .tl-item p{font-size:14px;opacity:0.85;line-height:1.55;}
   .tl-year{font-family:'Anton',sans-serif;font-size:22px;color:var(--orange);flex-shrink:0;width:64px;}
+  .tl-thumb{width:140px;height:140px;border-radius:12px;object-fit:cover;flex-shrink:0;}
+  @media (max-width:720px){ .tl-thumb{width:100%;height:200px;} }
 
   .step-grid{display:flex;flex-direction:column;gap:16px;}
   .step-item{display:flex;gap:20px;align-items:flex-start;padding:22px 24px;background:var(--white);border-radius:16px;border:1px solid rgba(39,54,85,0.08);}
@@ -146,28 +164,28 @@
   }
   :focus-visible{outline:3px solid var(--orange);outline-offset:2px;}
   @media (prefers-reduced-motion: reduce){*{transition:none !important;scroll-behavior:auto !important;}}
-  .rs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
-  .rs-card{background:var(--cream);border-radius:18px;padding:30px 26px;}
-  .rs-card h3{font-family:'Inter',sans-serif;font-weight:700;font-size:18px;color:var(--navy);margin:8px 0 8px;text-transform:none;}
-  .rs-card p{font-size:15px;line-height:1.6;}
-  .study{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:start;}
-  .study-cover{display:block;position:sticky;top:100px;}
-  .study-cover img{width:100%;height:auto;border-radius:10px;box-shadow:0 18px 40px rgba(39,54,85,0.22);transition:transform .2s;}
-  .study-cover:hover img{transform:translateY(-4px);}
-  .study-body > p{font-size:16px;line-height:1.7;}
-  .study-body h3{font-family:'Inter',sans-serif;font-weight:700;font-size:18px;color:var(--navy);margin:30px 0 12px;text-transform:none;}
-  .study-facts{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
-  .study-facts li{background:var(--white);border-radius:14px;padding:16px 14px;}
-  .study-facts strong{display:block;font-family:'Anton',sans-serif;font-weight:400;font-size:26px;color:var(--navy);line-height:1.1;}
-  .study-facts span{font-size:13px;color:var(--navy);opacity:.75;line-height:1.35;display:block;margin-top:4px;}
-  .study-list{list-style:none;padding:0;margin:0;}
-  .study-list li{position:relative;padding:0 0 10px 22px;font-size:15px;line-height:1.6;}
-  .study-list li::before{content:'';position:absolute;left:2px;top:9px;width:8px;height:8px;border-radius:50%;background:var(--orange);}
-  .study-actions{margin:28px 0 22px;}
-  .study-meta{font-size:14px;line-height:1.6;opacity:.85;}
-  .study-cite{font-size:13px;line-height:1.6;margin-top:14px;padding:14px 16px;background:rgba(255,255,255,0.6);border-radius:12px;}
-  .study-cite span{display:block;font-weight:700;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--orange);margin-bottom:4px;}
-  @media (max-width:900px){.rs-grid{grid-template-columns:1fr;} .study{grid-template-columns:1fr;gap:28px;} .study-cover{position:static;max-width:220px;} .study-facts{grid-template-columns:repeat(2,1fr);}}
+  .split{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center;}
+  .split img.ph{width:100%;border-radius:16px;display:block;}
+  .split p{font-size:16px;line-height:1.7;color:var(--navy);opacity:.88;}
+  .split ul.dots{list-style:none;padding:0;margin:16px 0 0;}
+  .split ul.dots li{position:relative;padding:0 0 10px 22px;font-size:15px;line-height:1.6;}
+  .split ul.dots li::before{content:'';position:absolute;left:2px;top:9px;width:8px;height:8px;border-radius:50%;background:var(--orange);}
+  .sec-anchor{scroll-margin-top:80px;}
+  .card-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
+  .card-grid.three{grid-template-columns:repeat(3,1fr);}
+  .xcard{background:var(--white);border-radius:18px;padding:26px;border:1px solid rgba(39,54,85,0.08);display:flex;flex-direction:column;}
+  .bg-white .xcard{background:var(--cream);border:0;}
+  .xcard img{width:100%;height:190px;object-fit:cover;border-radius:12px;margin-bottom:18px;}
+  .xcard .tag{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--orange);font-weight:700;margin-bottom:8px;}
+  .xcard h3{font-family:'Inter',sans-serif;font-weight:700;font-size:19px;color:var(--navy);text-transform:none;margin-bottom:8px;}
+  .xcard p{font-size:15px;line-height:1.6;color:var(--navy);opacity:.85;}
+  .xcard .more{margin-top:auto;padding-top:12px;font-size:13px;font-weight:700;color:var(--orange);text-decoration:underline;}
+  .xcard.muted{background:transparent;border:2px dashed rgba(39,54,85,0.18);justify-content:center;}
+  .crumb a{color:inherit;}
+  .tl-item img.tl-thumb{object-fit:cover;}
+  @media (max-width:900px){.split,.card-grid,.card-grid.three{grid-template-columns:1fr;gap:22px;} .split img.ph{order:-1;}}
+  .spotify{border-radius:12px;display:block;margin-top:8px;}
+  .wc-feature{margin-top:0;}
 </style>
 </head>
 <body>
@@ -181,32 +199,30 @@
         <button class="drop-toggle" type="button" aria-label="Show our work areas" aria-expanded="false"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5L5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         <div class="drop-menu">
           <div class="drop-group">
-            <span class="drop-label">Research &amp; Policy</span>
-            <a href="research.html">Research Program</a>
-            <a href="research.html#marcona">Marcona Study, with Fondemar</a>
+            <a class="drop-label" href="research-policy.html">Research &amp; Policy</a>
+            <a href="research-policy/peru.html">Peru</a>
+            <a href="research-policy.html#policy">Policy &amp; Advocacy</a>
           </div>
           <div class="drop-group">
-            <span class="drop-label">Community &amp; Education</span>
-            <a href="work.html#workshops">Workshops &amp; Webinars</a>
-            <a href="events.html#community-education">Water Caf&eacute;s</a>
-            <a href="work.html#podcast">Podcast</a>
-            <a href="work.html#field-work">Field Work</a>
+            <a class="drop-label" href="community-education.html">Community &amp; Education</a>
+            <a href="community-education.html#workshops">Workshops &amp; Webinars</a>
+            <a href="community-education.html#water-cafes">Water Caf&eacute;s</a>
+            <a href="community-education.html#podcast">Podcast</a>
+            <a href="community-education.html#projects">Projects</a>
           </div>
           <div class="drop-group">
-            <span class="drop-label">Products &amp; Services</span>
+            <a class="drop-label" href="products-services.html">Products &amp; Services</a>
             <a href="toolkit.html">Waterways of Change Toolkit</a>
-            <a href="youth.html">Ambassador Program</a>
-            <a href="shop.html">All Products &amp; Services</a>
+            <a href="products-services.html#services">Consulting &amp; Workshops</a>
           </div>
         </div>
       </div>
-      <a href="youth.html">Youth in Action</a>
-      <a href="events.html">Events</a>
+      <a href="behind.html">Behind AWA</a>
       <a href="un-water-conference.html">UN Water Conference</a>
       <a href="impact.html">Impact</a>
       <a href="sdgs.html">Know Your SDGs</a>
-      <a href="behind.html">Behind AWA</a>
       <a href="blog/index.html">Blog</a>
+      <a href="behind.html#join-awa">Join AWA</a>
     </div>
     <a href="https://gofund.me/d1b1653e1" class="btn btn-outline-navy" target="_blank" rel="noopener">Donate</a>
     <button class="mobile-toggle" aria-label="Menu">&#9776;</button>
@@ -215,91 +231,138 @@
 
 <section class="page-hero">
   <div class="wrap">
-    <div class="eyebrow"><a href="work.html" style="color:inherit;">Our Work</a> &middot; Research</div>
-    <h1>Research led by young people, for their communities.</h1>
-    <p>We study how young people experience water in their own territories, and turn what they tell us into evidence that local authorities, partners and international forums can act on.</p>
+    <div class="eyebrow crumb"><a href="work.html">Our Work</a> &middot; Community &amp; Education</div>
+    <h1>Learning, meeting and sharing around water.</h1>
+    <p>Our Community &amp; Education team creates spaces where people learn about water justice and connect with each other: workshops and webinars, Water Caf&eacute;s, our podcast and community projects.</p>
   </div>
 </section>
 
-<section class="bg-white">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">How We Research</div>
-      <h2>Evidence that starts in the community</h2>
-      <p>AWA's research program is young, and it is growing. Every study follows the same three principles.</p>
+<section class="bg-white sec-anchor" id="workshops">
+  <div class="wrap split">
+    <div>
+      <div class="section-head" style="margin-bottom:12px;">
+        <div class="eyebrow">Workshops &amp; Webinars</div>
+        <h2>Learning together, online and in person</h2>
+      </div>
+      <p>Skill-building sessions on water justice, advocacy and leadership, delivered with partners like the World Bank's Young Water Professionals Network, SAYWiW and the Mental Health Youth Alliance.</p>
+      <ul class="dots">
+        <li><strong>World Bank webinars (2024):</strong> Indigenous youth perspectives on water in Latin America, and young women leaders in water.</li>
+        <li><strong>Wellbeing sessions</strong> with the Mental Health Youth Alliance for young changemakers facing climate anxiety.</li>
+      </ul>
+      <a href="products-services.html#services" style="display:inline-block;margin-top:10px;font-size:13px;font-weight:700;color:var(--orange);text-decoration:underline;">Book a workshop for your organization &rarr;</a>
     </div>
-    <div class="rs-grid">
-      <div class="rs-card"><div class="pillar-mark">01</div><h3>Youth at the center</h3><p>Young people are not only respondents. They help design the questions, collect the data and propose the solutions.</p></div>
-      <div class="rs-card"><div class="pillar-mark">02</div><h3>With local partners</h3><p>We work hand in hand with organizations rooted in each territory, so the research reflects local realities and stays with the community.</p></div>
-      <div class="rs-card"><div class="pillar-mark">03</div><h3>From data to decisions</h3><p>Findings go back to schools and local authorities, and travel to the spaces where water policy is made, including the 2026 UN Water Conference.</p></div>
-    </div>
+    <img class="ph" src="img/work/workshops.webp" alt="Online capacity-building session with young people" loading="lazy">
   </div>
 </section>
 
-<section class="bg-sage" id="marcona">
+<section class="bg-sage sec-anchor" id="water-cafes">
   <div class="wrap">
     <div class="section-head">
-      <div class="eyebrow">Study 01 &middot; 2026</div>
-      <h2>Youth Innovation &amp; Participation for Sustainable Water Management in San Juan de Marcona, Ica</h2>
+      <div class="eyebrow">Water Caf&eacute;s</div>
+      <h2>A community that cares about water justice</h2>
+      <p>Informal gatherings to listen, exchange ideas and connect over water. Barcelona was the first, and more cities will follow.</p>
     </div>
-    <div class="study">
-      <a class="study-cover" href="AWA-Marcona-Report.pdf" target="_blank" rel="noopener"><img src="img/marcona-cover.webp" alt="Cover of the Marcona research report" width="440" height="622" loading="lazy"></a>
-      <div class="study-body">
-        <p>In San Juan de Marcona, a coastal mining town in Peru's desert region of Ica, water depends heavily on infrastructure tied to extractive industries. We asked how much young people know about water in their community, how they experience it day to day, and whether they want a say in how it is managed.</p>
-        <ul class="study-facts">
-          <li><strong>60</strong><span>students aged 14&ndash;15</span></li>
-          <li><strong>2</strong><span>public schools</span></li>
-          <li><strong>Oct 2025</strong><span>fieldwork</span></li>
-          <li><strong>Mixed</strong><span>surveys + participatory activities</span></li>
-        </ul>
-        <h3>What we found</h3>
-        <ul class="study-list">
-          <li><strong>Unequal access.</strong> Students living in mining company housing feel far more water-secure than those in informal settlements.</li>
-          <li><strong>A gap with official data.</strong> What young people experience does not match the figures reported by local authorities.</li>
-          <li><strong>A gender gap.</strong> Young women and men see their role and influence in community water management very differently.</li>
-          <li><strong>Scarcity has become normal.</strong> Students propose ways to adapt to the lack of water rather than prevent it.</li>
-        </ul>
-        <h3>What we recommend</h3>
-        <ul class="study-list">
-          <li><strong>Citizen science:</strong> a platform for young people to report water continuity, cost and quality in real time.</li>
-          <li><strong>A Youth Water Council</strong> with a seat in the Municipal Environmental Commission.</li>
-          <li><strong>A Water Observatory</strong> to monitor the Jahuay aquifer together with the community.</li>
-        </ul>
-        <div class="study-actions">
-          <a href="AWA-Marcona-Report.pdf" class="btn btn-orange" target="_blank" rel="noopener">Read the full report (PDF, in Spanish)</a>
-        </div>
-        <p class="study-meta">In partnership with <strong>Fondemar</strong>. Research and writing: Andrea C&aacute;ceres and Santiago Andr&eacute;s, with Micaela Cossio and Andrea Yacavilca. Fieldwork: Mar&iacute;a Fernanda Chaparro and the Fondemar team.</p>
-        <p class="study-cite"><span>How to cite</span>The AWA Project &amp; Fondemar (2026). <em>Innovaci&oacute;n y Participaci&oacute;n Juvenil para la Gesti&oacute;n H&iacute;drica Sostenible en San Juan de Marcona, Ica.</em> Peru.</p>
+    <div class="wc-feature" id="barcelona">
+      <div class="wc-text">
+        <div class="wc-kicker">Barcelona &middot; October 2026</div>
+        <h3>Our first Water Caf&eacute;</h3>
+        <p>An afternoon of short talks and open conversation about water justice. Speakers shared how groundwater shapes our coasts and what young people are asking for in water policy, and everyone joined in, starting with one question: what is the first word that comes to mind when you think about water?</p>
+      </div>
+      <div class="wc-gallery">
+        <button type="button" class="wc-item" data-full="img/water-cafe/wc-07.webp" aria-label="Open photo: Panel of speakers at the first AWA Water Caf&eacute; in Barcelona"><img src="img/water-cafe/wc-07-t.webp" alt="Panel of speakers at the first AWA Water Caf&eacute; in Barcelona" width="600" height="420" loading="lazy" decoding="async"></button>
+        <button type="button" class="wc-item" data-full="img/water-cafe/wc-01.webp" aria-label="Open photo: Presenting the youth position paper: what young people are asking for in water policy"><img src="img/water-cafe/wc-01-t.webp" alt="Presenting the youth position paper: what young people are asking for in water policy" width="600" height="420" loading="lazy" decoding="async"></button>
+        <button type="button" class="wc-item" data-full="img/water-cafe/wc-02.webp" aria-label="Open photo: Participants in a circle during the open conversation"><img src="img/water-cafe/wc-02-t.webp" alt="Participants in a circle during the open conversation" width="600" height="420" loading="lazy" decoding="async"></button>
+        <button type="button" class="wc-item" data-full="img/water-cafe/wc-03.webp" aria-label="Open photo: Opening activity: the first word that comes to mind when thinking about water"><img src="img/water-cafe/wc-03-t.webp" alt="Opening activity: the first word that comes to mind when thinking about water" width="600" height="420" loading="lazy" decoding="async"></button>
+        <button type="button" class="wc-item" data-full="img/water-cafe/wc-04.webp" aria-label="Open photo: Talk on coastal groundwater: the coast continues underground"><img src="img/water-cafe/wc-04-t.webp" alt="Talk on coastal groundwater: the coast continues underground" width="600" height="420" loading="lazy" decoding="async"></button>
+        <button type="button" class="wc-item" data-full="img/water-cafe/wc-05.webp" aria-label="Open photo: Open conversation with participants"><img src="img/water-cafe/wc-05-t.webp" alt="Open conversation with participants" width="600" height="420" loading="lazy" decoding="async"></button>
+        <button type="button" class="wc-item" data-full="img/water-cafe/wc-06.webp" aria-label="Open photo: The three speakers of our first Water Caf&eacute;"><img src="img/water-cafe/wc-06-t.webp" alt="The three speakers of our first Water Caf&eacute;" width="600" height="420" loading="lazy" decoding="async"></button>
+        <button type="button" class="wc-item" data-full="img/water-cafe/wc-08.webp" aria-label="Open photo: The AWA team at the Water Caf&eacute; in Barcelona"><img src="img/water-cafe/wc-08-t.webp" alt="The AWA team at the Water Caf&eacute; in Barcelona" width="600" height="420" loading="lazy" decoding="async"></button>
+      </div>
+    </div>
+    <dialog class="wc-lightbox" aria-label="Water Caf&eacute; photos">
+      <img alt="">
+      <button type="button" class="lb-btn lb-close" aria-label="Close">&times;</button>
+      <button type="button" class="lb-btn lb-prev" aria-label="Previous photo">&lsaquo;</button>
+      <button type="button" class="lb-btn lb-next" aria-label="Next photo">&rsaquo;</button>
+    </dialog>
+  </div>
+</section>
+
+<section class="bg-white sec-anchor" id="podcast">
+  <div class="wrap split">
+    <div>
+      <div class="section-head" style="margin-bottom:12px;">
+        <div class="eyebrow">Podcast</div>
+        <h2>Water Voices Around the World</h2>
+      </div>
+      <p>Conversations with youth leaders, researchers and communities confronting water challenges across the globe. Twelve episodes and counting.</p>
+      <p style="font-size:14px;font-weight:700;margin-top:18px;">Listen to our latest episode</p>
+      <iframe class="spotify" src="https://open.spotify.com/embed/episode/4cHie5cov5k3huP9rxSLvW?utm_source=generator" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Water Voices Around the World, latest episode on Spotify"></iframe>
+    </div>
+    <img class="ph" src="img/work/podcast.webp" alt="Water Voices Around the World podcast cover" loading="lazy" style="max-width:300px;justify-self:center;">
+  </div>
+</section>
+
+<section class="bg-sage sec-anchor" id="community-events">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Community Events</div>
+      <h2>Closer to home</h2>
+      <p>Not every AWA event is on an international stage. Our most direct work happens in community.</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <img class="tl-thumb" src="img/events/sustainability-fair.webp" alt="Students at the Sustainability Fair, Colegio San Ignacio de Recalde" loading="lazy">
+        <div class="tl-year">2026</div>
+        <div><h3>Sustainability Fair, Colegio San Ignacio de Recalde</h3><p>AWA ran an educational fair with students, bringing water justice and sustainability into the classroom for the next generation.</p></div>
+      </div>
+      <div class="tl-item">
+        <img class="tl-thumb" src="img/events/climate-cafe-lima.webp" alt="Climate Caf&eacute; Lima event flyer" loading="lazy">
+        <div class="tl-year">2025</div>
+        <div><h3>Climate Caf&eacute;, Por Mi Parque, Lima, Peru</h3><p>AWA contributed to the international alliances and cooperation block on NDC reductions and the 2030 Agenda.</p></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="bg-white">
+<section class="bg-white sec-anchor" id="projects">
   <div class="wrap">
-    <div class="section-head" style="margin-bottom:0;">
-      <div class="eyebrow">What's Next</div>
-      <h2>More studies in 2027</h2>
-      <p>Marcona is our first study, not our last. Our Research &amp; Policy team is preparing new studies with young people in other communities, and each one will be published here.</p>
+    <div class="section-head">
+      <div class="eyebrow">Projects</div>
+      <h2>Projects we have run</h2>
+      <p>Hands-on projects that put learning into practice with young people and communities.</p>
+    </div>
+    <div class="card-grid">
+      <div class="xcard" id="ambassador-program">
+        <img src="img/work/ambassador.webp" alt="Online training session of the Ambassador Program" loading="lazy">
+        <div class="tag">Youth Leadership</div>
+        <h3>The Ambassador Program</h3>
+        <p>A training program that prepared young people to step into water advocacy: building skills, designing local projects and joining a global network of youth change-makers.</p>
+      </div>
+      <div class="xcard" id="field-work">
+        <img src="img/work/field-work.webp" alt="Fog-harvesting nets in Peru's coastal desert" loading="lazy">
+        <div class="tag">Field Work</div>
+        <h3>Fog-Harvesting Nets</h3>
+        <p>Practical, on-the-ground solutions like our fog-harvesting nets piloted in Peru's coastal desert, putting innovation directly into communities' hands.</p>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="cta-strip">
   <div class="wrap">
-    <h2>Research is one part of the work.</h2>
-    <p>See how it connects with our advocacy and community projects.</p>
+    <h2>Want to bring this to your community?</h2>
+    <p>We run workshops for schools, universities and organizations.</p>
     <div class="cta-row">
-      <a href="work.html" class="btn btn-orange btn-lg">Back to Our Work</a>
-      <a href="impact.html" class="btn btn-outline-light btn-lg">View Our Impact</a>
+      <a href="products-services.html#services" class="btn btn-orange btn-lg">See our services</a>
+      <a href="behind.html#join-awa" class="btn btn-outline-light btn-lg">Join AWA</a>
     </div>
   </div>
 </section>
 
-
 <footer>
   <div class="wrap">
-    &copy; 2026 The AWA Project &middot; A youth-led movement for water justice
+    &copy; 2026 The AWA Project &middot; A youth-led nonprofit organization for water justice
   </div>
 </footer>
 
@@ -312,7 +375,8 @@
   .drop-toggle svg{transition:transform .2s;}
   .drop-menu{position:absolute;top:100%;left:-18px;width:max-content;padding:16px;margin-top:10px;background:var(--white,#fff);border-radius:14px;box-shadow:0 14px 34px rgba(39,54,85,.16);display:grid;grid-template-columns:repeat(3,minmax(190px,auto));gap:4px 14px;opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity .15s,transform .15s,visibility .15s;z-index:60;}
   .drop-group{display:flex;flex-direction:column;}
-  .drop-label{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--orange);padding:4px 12px 6px;white-space:nowrap;}
+  .drop-label,.drop-menu a.drop-label{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--orange);padding:4px 12px 6px;white-space:nowrap;}
+  .drop-menu a.drop-label:hover{background:none;text-decoration:underline;}
   .drop-menu::before{content:'';position:absolute;left:0;right:0;top:-14px;height:14px;}
   .drop-menu a{display:block;padding:9px 12px;border-radius:8px;font-size:14px;opacity:1 !important;}
   .drop-menu a:hover,.drop-menu a:focus-visible{background:var(--cream,#FBF8F3);color:var(--orange);}
@@ -347,6 +411,15 @@ document.querySelectorAll('.drop-toggle').forEach(function(b){
 });
 document.addEventListener('click',function(e){document.querySelectorAll('.nav-drop.open').forEach(function(d){if(!d.contains(e.target)){d.classList.remove('open');d.querySelector('.drop-toggle').setAttribute('aria-expanded','false');}});});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.nav-drop.open').forEach(function(d){d.classList.remove('open');});});
+</script>
+<script>
+(function(){var d=document.querySelector('.wc-lightbox');if(!d||!d.showModal)return;var items=[].slice.call(document.querySelectorAll('.wc-item')),img=d.querySelector('img'),i=0;
+function show(n){i=(n+items.length)%items.length;img.src=items[i].dataset.full;img.alt=items[i].querySelector('img').alt;}
+items.forEach(function(b,n){b.addEventListener('click',function(){show(n);d.showModal();});});
+d.querySelector('.lb-close').onclick=function(){d.close();};d.querySelector('.lb-prev').onclick=function(){show(i-1);};d.querySelector('.lb-next').onclick=function(){show(i+1);};
+d.addEventListener('click',function(e){if(e.target===d)d.close();});
+d.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1);});
+if(location.hash)window.addEventListener('load',function(){var e=document.getElementById(location.hash.slice(1));if(e)e.scrollIntoView();});})();
 </script>
 </body>
 </html>
