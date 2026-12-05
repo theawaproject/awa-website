@@ -164,12 +164,13 @@
   }
   :focus-visible{outline:3px solid var(--orange);outline-offset:2px;}
   @media (prefers-reduced-motion: reduce){*{transition:none !important;scroll-behavior:auto !important;}}
-  .bt-facts{list-style:none;padding:0;margin:0;display:grid;gap:12px;}
-  .bt-facts li{background:var(--white);border-radius:14px;padding:18px 20px;}
-  .bt-facts strong{display:block;font-family:'Anton',sans-serif;font-weight:400;font-size:24px;color:var(--navy);line-height:1.15;}
-  .bt-facts span{display:block;font-size:14px;color:var(--navy);opacity:.75;margin-top:4px;}
-  .bt-credit{font-size:14px !important;opacity:.8;}
-  .bt-credit a{text-decoration:underline;color:var(--orange);font-weight:700;}
+  .bt-link{color:var(--orange);font-weight:700;text-decoration:underline;}
+  .bt-quote{font-family:'Anton',sans-serif;font-size:22px !important;line-height:1.3 !important;color:var(--navy) !important;opacity:1 !important;margin-top:18px;}
+  .bt-play{background:var(--white);border-radius:18px;padding:26px 28px;}
+  .bt-play h3{font-family:'Inter',sans-serif;font-weight:800;font-size:18px;color:var(--navy);text-transform:none;margin-bottom:14px;}
+  .bt-play ol{list-style:none;counter-reset:s;padding:0;margin:0;}
+  .bt-play li{counter-increment:s;position:relative;padding:0 0 14px 44px;font-size:15px;line-height:1.55;color:var(--navy);}
+  .bt-play li::before{content:counter(s);position:absolute;left:0;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--orange);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;}
   .split{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center;}
   .split img.ph{width:100%;border-radius:16px;display:block;}
   .split p{font-size:16px;line-height:1.7;color:var(--navy);opacity:.88;margin-bottom:14px;}
@@ -312,21 +313,24 @@
 <section class="bg-sage sec-anchor" id="basin-territory">
   <div class="wrap">
     <div class="section-head">
-      <div class="eyebrow">Educational Card Game &middot; New</div>
+      <div class="eyebrow">Youth-Led Trading Card Game &middot; New</div>
       <h2>Basin &amp; Territory</h2>
-      <p>A trading card game by The AWA Project, created to make youth voices visible at the UN 2026 Water Conference, from the negotiation rooms to the hallways.</p>
+      <p>A trading card game created by The AWA Project for the UN 2026 Water Conference in Abu Dhabi. It takes water conversations beyond the negotiation rooms and into the hallways, turning casual encounters between delegates, youth, speakers and organizations into conversations about water.</p>
     </div>
     <div class="split" style="align-items:start;">
       <div>
-        <p>The first edition explores three Latin American basins: the <strong>Amazon</strong>, <strong>Lake Titicaca</strong> and <strong>La Plata</strong>. Each deck holds 10 cards, and each card is a river, lake, wetland or aquifer, with its countries, its water, its size, the guardian that protects it, the threat it faces and a fun fact.</p>
-        <p>Players trade cards with the people they meet. Every trade is a conversation about water. Collect cards from different basins, reach 60 points, and become a <strong>Water Legend</strong>.</p>
-        <p class="bt-credit">Illustrated by Peruvian artist <a href="https://www.instagram.com/floripondiox/" target="_blank" rel="noopener">Flavia Baltodano</a>.</p>
+        <p>The first edition features three Latin American basins: the <strong>Amazon</strong>, <strong>Lake Titicaca</strong> and <strong>La Plata</strong>. Each card is a real river, lake, wetland or aquifer, with the countries it crosses, its guardian species, the threats it faces and a fun fact. Each basin has its own illustration by Peruvian artist <a class="bt-link" href="https://www.instagram.com/floripondiox/" target="_blank" rel="noopener">Flavia Baltodano (@floripondiox)</a>. The cards are available in English and Spanish.</p>
+        <p class="bt-quote">You can&rsquo;t win alone: every trade is a new conversation about water.</p>
       </div>
-      <ul class="bt-facts">
-        <li><strong>3 basins</strong><span>Amazon, Lake Titicaca and La Plata</span></li>
-        <li><strong>10 cards per deck</strong><span>Rivers, lakes, wetlands and aquifers</span></li>
-        <li><strong>60 points</strong><span>Trade, collect and become a Water Legend</span></li>
-      </ul>
+      <div class="bt-play">
+        <h3>How to play</h3>
+        <ol>
+          <li>Get a pack of 5 cards from one basin.</li>
+          <li>Trade cards with the people you meet.</li>
+          <li>Add up your card points, plus 5 for every different basin in your hand.</li>
+          <li>Reach 60 points and become a <strong>Water Legend</strong>.</li>
+        </ol>
+      </div>
     </div>
   </div>
 </section>
