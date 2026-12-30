@@ -190,6 +190,24 @@
 
 
 
+  .wc-feature{margin-top:28px;background:var(--white);border-radius:20px;padding:32px;scroll-margin-top:100px;}
+  .wc-kicker{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--orange);margin-bottom:8px;}
+  .wc-text h3{font-family:'Inter',sans-serif;font-weight:800;font-size:22px;color:var(--navy);text-transform:none;margin-bottom:10px;}
+  .wc-text p{font-size:15px;line-height:1.65;max-width:760px;color:var(--navy);opacity:.85;}
+  .wc-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:24px;}
+  .wc-item{padding:0;border:0;background:none;cursor:zoom-in;border-radius:12px;overflow:hidden;display:block;}
+  .wc-item img{width:100%;height:auto;aspect-ratio:10/7;object-fit:cover;display:block;transition:transform .3s;}
+  .wc-item:hover img,.wc-item:focus-visible img{transform:scale(1.04);}
+  .wc-item:focus-visible{outline:3px solid var(--orange);outline-offset:2px;}
+  .wc-lightbox{margin:auto;border:0;padding:0;background:transparent;max-width:min(1100px,94vw);max-height:92vh;overflow:visible;}
+  .wc-lightbox::backdrop{background:rgba(20,28,45,.88);}
+  .wc-lightbox img{display:block;max-width:min(1100px,94vw);max-height:86vh;border-radius:10px;}
+  .lb-btn{position:absolute;background:rgba(255,255,255,.92);color:var(--navy);border:0;width:44px;height:44px;border-radius:50%;font-size:28px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;}
+  .lb-close{top:-14px;right:-14px;}
+  .lb-prev{left:10px;top:50%;transform:translateY(-50%);}
+  .lb-next{right:10px;top:50%;transform:translateY(-50%);}
+  @media (max-width:720px){.wc-feature{padding:20px;} .wc-gallery{grid-template-columns:repeat(2,1fr);gap:8px;} .lb-close{top:8px;right:8px;}}
+  .wc-feature{margin-top:0;}
 </style>
 </head>
 <body>
@@ -242,7 +260,7 @@
     <p class="lede">A youth-led organization from Peru, accredited to the conference, bringing Global South and Latin American youth voices into the room where global water decisions are made.</p>
     <div class="hero-links">
       <a href="#basin-territory" class="btn btn-orange">Play Basin &amp; Territory</a>
-      <a href="#events" class="btn btn-outline-light">Where to find us</a>
+      <a href="#photos" class="btn btn-outline-light">See the photos</a>
     </div>
   </div>
 </section>
@@ -355,6 +373,31 @@
   </div>
 </section>
 
+<section class="bg-white" id="photos">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Abu Dhabi in photos</div>
+      <h2>Our days at the conference</h2>
+    </div>
+    <div class="wc-gallery">
+        <button type="button" class="wc-item" data-full="img/abu-dhabi/01-podium.webp" aria-label="Open photo: Andrea C&aacute;ceres at the podium of the 2026 UN Water Conference in Abu Dhabi"><img src="img/abu-dhabi/01-podium-t.webp" alt="Andrea C&aacute;ceres at the podium of the 2026 UN Water Conference in Abu Dhabi" width="600" height="420" loading="lazy" decoding="async"></button>
+        <button type="button" class="wc-item" data-full="img/abu-dhabi/02-cards.webp" aria-label="Open photo: Showing the Basin &amp; Territory cards in the plenary hall"><img src="img/abu-dhabi/02-cards-t.webp" alt="Showing the Basin &amp; Territory cards in the plenary hall" width="600" height="420" loading="lazy" decoding="async"></button>
+        <button type="button" class="wc-item" data-full="img/abu-dhabi/03-eu-pavilion.webp" aria-label="Open photo: At the EU Water Pavilion with Commissioner Jessika Roswall and young leaders, holding the Global Youth Water Declaration"><img src="img/abu-dhabi/03-eu-pavilion-t.webp" alt="At the EU Water Pavilion with Commissioner Jessika Roswall and young leaders, holding the Global Youth Water Declaration" width="600" height="420" loading="lazy" decoding="async"></button>
+        <button type="button" class="wc-item" data-full="img/abu-dhabi/04-khalifa-panel.webp" aria-label="Open photo: Youth4Water panel at the Khalifa University stand"><img src="img/abu-dhabi/04-khalifa-panel-t.webp" alt="Youth4Water panel at the Khalifa University stand" width="600" height="420" loading="lazy" decoding="async"></button>
+        <button type="button" class="wc-item" data-full="img/abu-dhabi/05-trading-cards.webp" aria-label="Open photo: Trading Basin &amp; Territory cards with delegates"><img src="img/abu-dhabi/05-trading-cards-t.webp" alt="Trading Basin &amp; Territory cards with delegates" width="600" height="420" loading="lazy" decoding="async"></button>
+        <button type="button" class="wc-item" data-full="img/abu-dhabi/06-water-legends.webp" aria-label="Open photo: Our first Water Legends at the conference"><img src="img/abu-dhabi/06-water-legends-t.webp" alt="Our first Water Legends at the conference" width="600" height="420" loading="lazy" decoding="async"></button>
+        <button type="button" class="wc-item" data-full="img/abu-dhabi/07-team.webp" aria-label="Open photo: The AWA team at the UN Water Conference"><img src="img/abu-dhabi/07-team-t.webp" alt="The AWA team at the UN Water Conference" width="600" height="420" loading="lazy" decoding="async"></button>
+        <button type="button" class="wc-item" data-full="img/abu-dhabi/08-peru-delegation.webp" aria-label="Open photo: With the Peruvian delegation at the UN Water Conference"><img src="img/abu-dhabi/08-peru-delegation-t.webp" alt="With the Peruvian delegation at the UN Water Conference" width="600" height="420" loading="lazy" decoding="async"></button>
+    </div>
+    <dialog class="wc-lightbox" aria-label="Photos from Abu Dhabi">
+      <img alt="">
+      <button type="button" class="lb-btn lb-close" aria-label="Close">&times;</button>
+      <button type="button" class="lb-btn lb-prev" aria-label="Previous photo">&lsaquo;</button>
+      <button type="button" class="lb-btn lb-next" aria-label="Next photo">&rsaquo;</button>
+    </dialog>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
     &copy; 2026 The AWA Project &middot; A youth-led movement for water justice
@@ -414,5 +457,14 @@ d.querySelector('.lb-close').onclick=function(){d.close();};d.querySelector('.lb
 d.addEventListener('click',function(e){if(e.target===d)d.close();});d.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1);});})();
 </script>
 
+<script>
+(function(){var d=document.querySelector('.wc-lightbox');if(!d||!d.showModal)return;var items=[].slice.call(document.querySelectorAll('.wc-item')),img=d.querySelector('img'),i=0;
+function show(n){i=(n+items.length)%items.length;img.src=items[i].dataset.full;img.alt=items[i].querySelector('img').alt;}
+items.forEach(function(b,n){b.addEventListener('click',function(){show(n);d.showModal();});});
+d.querySelector('.lb-close').onclick=function(){d.close();};d.querySelector('.lb-prev').onclick=function(){show(i-1);};d.querySelector('.lb-next').onclick=function(){show(i+1);};
+d.addEventListener('click',function(e){if(e.target===d)d.close();});
+d.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1);});
+if(location.hash)window.addEventListener('load',function(){var e=document.getElementById(location.hash.slice(1));if(e)e.scrollIntoView();});})();
+</script>
 </body>
 </html>

@@ -182,6 +182,13 @@
   .bt-lightbox .lb-prev{left:-58px;top:50%;transform:translateY(-50%);}
   .bt-lightbox .lb-next{right:-58px;top:50%;transform:translateY(-50%);}
   @media (max-width:720px){.bt-deck{grid-template-columns:1fr;gap:10px;} .bt-open{max-width:340px;margin:0 auto;} .bt-lightbox .lb-close{top:8px;right:8px;} .bt-lightbox .lb-prev{left:8px;} .bt-lightbox .lb-next{right:8px;}}
+  .bt-photos{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px;}
+  .bt-photos figure{margin:0;}
+  .bt-photos img{width:100%;height:auto;aspect-ratio:10/7;object-fit:cover;border-radius:14px;display:block;}
+  .bt-photos figcaption{font-size:14px;font-weight:600;color:var(--navy);margin-top:8px;}
+  .bt-more-photos{margin-top:14px;font-weight:700;font-size:15px;}
+  .bt-more-photos a{color:var(--navy);text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:3px;}
+  @media (max-width:720px){.bt-photos{grid-template-columns:1fr;}}
   .bt-link{color:var(--orange);font-weight:700;text-decoration:underline;}
   .bt-quote{font-family:'Anton',sans-serif;font-size:22px !important;line-height:1.3 !important;color:var(--navy) !important;opacity:1 !important;margin-top:18px;}
   .bt-cta{display:block;text-align:center;margin-top:8px;}
@@ -361,6 +368,11 @@
         <figcaption>Example: the Amazon River card</figcaption>
       </figure>
     </div>
+    <div class="bt-photos">
+      <figure><img src="img/abu-dhabi/02-cards-t.webp" alt="Showing the Basin &amp; Territory cards at the 2026 UN Water Conference" width="600" height="420" loading="lazy"><figcaption>Bringing the cards into the plenary hall</figcaption></figure>
+      <figure><img src="img/abu-dhabi/06-water-legends-t.webp" alt="Our first Water Legends at the 2026 UN Water Conference" width="600" height="420" loading="lazy"><figcaption>Our first Water Legends in Abu Dhabi</figcaption></figure>
+    </div>
+    <p class="bt-more-photos"><a href="un-water-conference.html#photos">See more photos from Abu Dhabi &rarr;</a></p>
     <dialog class="bt-lightbox" aria-label="Basin &amp; Territory cards">
       <img alt="">
       <button type="button" class="lb-btn lb-close" aria-label="Close">&times;</button>
